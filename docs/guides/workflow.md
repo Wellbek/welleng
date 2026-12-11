@@ -36,6 +36,7 @@ The mode skill runs them for you when a playbook step needs one.
 | `/welleng:show-me-your-work` | You want a decision log for long or unattended work |
 | `/welleng:no-comments` | You want comments stripped before review |
 | `/welleng:figure-it-out` | No playbook fits the task |
+| `/welleng:homework` | You have a problem sheet to solve in the course's own methods and notation, graded before you hand it in |
 | `/welleng:verify-setup`, `/welleng:verify-maintain` | A project needs a scripted way to prove behavior, or its map is stale |
 | `/welleng:ketchup`, `/welleng:bro`, `/welleng:sharpen`, `/welleng:in-your-own-words` | You want a catch-up, a plain restatement, a deeper prompt or a playback of your goal |
 

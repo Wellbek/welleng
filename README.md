@@ -24,6 +24,7 @@ The plugin has no hooks and needs nothing but Claude Code, so it can be installe
 | `/welleng:arena` | Runs N parallel attempts at one task and merges the best parts |
 | `/welleng:swarm` | Fans out parallel workers over slices of a job and returns one report |
 | `/welleng:figure-it-out` | Designs an auditable playbook when no existing one fits |
+| `/welleng:homework` | Solves a graded assignment, rewrites it in the lecture's methods and notation, grades it with fresh subagents and revises |
 | `/welleng:show-me-your-work` | Keeps a TSV decision trail for long or unattended work |
 | `/welleng:how` | Explains how a subsystem works |
 | `/welleng:why` | Explains why something is built that way, from the record |

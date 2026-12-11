@@ -131,6 +131,7 @@ Agreement is not the default.
 
 Match the task to a playbook, read it, and copy its steps into the todo list before starting.
 Large, cross-cutting or unattended work, and any task no playbook fits, goes to `../figure-it-out/SKILL.md`.
+A graded assignment such as a problem sheet goes to `../homework/SKILL.md`.
 
 | Playbook | For |
 |---|---|
